@@ -1,0 +1,19 @@
+{
+    "name": "maxcode/module-export-select-all",
+    "description": "EN: Adds Exclude All / Include All / Invert Selection buttons to the attribute grid of the Magento 2 export screen. FR : Ajoute les boutons Tout exclure / Tout inclure / Inverser la sélection à la grille des attributs de l'écran d'export de Magento 2.",
+    "type": "magento2-module",
+    "license": "proprietary",
+    "keywords": ["magento2", "export", "import-export", "attributes", "admin"],
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "magento/framework": "^103.0",
+        "magento/module-backend": "*",
+        "magento/module-import-export": "*"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {
+            "Maxcode\\ExportSelectAll\\": ""
+        }
+    }
+}
