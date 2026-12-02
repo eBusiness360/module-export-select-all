@@ -2,6 +2,11 @@
 
 Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.2] - 2026-12-02 — Documentation
+
+### Modifié
+- README en anglais et en français (`README.md`, `README.fr.md`), comme les autres modules Maxcode gratuits ; `.gitignore` et `.gitattributes`. Aucun changement de code.
+
 ## [1.0.1] - 2026-12-02 — Maxcode Core installé avec le module
 
 ### Modifié
